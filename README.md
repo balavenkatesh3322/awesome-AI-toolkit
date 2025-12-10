@@ -243,6 +243,7 @@ For assessing AI models.
 |---------------|-----------------------------------------------------------------------------|---------------------------------------------------|-------|
 | Phoenix      | Observability for LLMs and vision models                                   | https://github.com/Arize-ai/phoenix               | 5k    |
 | DeepEval     | Unit testing for LLM outputs                                               | https://github.com/confident-ai/deepeval         | 8k    |
+| promptfoo    | Red teaming and evaluation for LLM security testing                        | https://github.com/promptfoo/promptfoo           | 6k    |
 | TruLens      | Tracking and evaluation for LLM experiments                                | https://github.com/truera/trulens                | 2k    |
 
 ### Monitoring & Observability
