@@ -273,6 +273,7 @@ Frameworks for building autonomous AI agents.
 | CrewAI       | Framework for orchestrating role-playing AI agents                         | https://github.com/joaomdmoura/crewAI            | 20k   |
 | MetaGPT      | Multi-agent framework simulating a software company                        | https://github.com/geekan/MetaGPT                | 40k   |
 | OpenHands    | AI agents for software development tasks                                   | https://github.com/All-Hands-AI/OpenHands        | 10k   |
+| OpenAgents   | Open-source platform for building AI agent networks with multi-protocol support | https://github.com/openagents-org/openagents     | -     |
 
 ### Generative AI
 Tools for generating text, images, and other content.
