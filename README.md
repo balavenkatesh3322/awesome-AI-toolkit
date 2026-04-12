@@ -323,6 +323,8 @@ Frameworks for optimizing and architecting large language models.
 
 ## 🆕 AI Development Assistants
 Tools that help developers write, debug, and optimize code using AI.
+| toprank | Open-source Claude Code plugin for SEO & Google Ads — meta tags, schema markup, keyword bids, CMS pushes | https://github.com/nowork-studio/toprank | 200+ |
+
 
 #### Beginner
 | Tool          | Description                                                                 | URL                                               | Stars |
