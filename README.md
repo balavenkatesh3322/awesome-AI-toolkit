@@ -495,3 +495,5 @@ Fork, add to tables (include description, URL, stars), and PR. Focus on open-sou
 
 ## License
 MIT License
+
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) — Real-time monitoring dashboard for OpenClaw AI agents: token usage, session tracking, 7-day trends, WebSocket updates
