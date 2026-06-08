@@ -273,6 +273,7 @@ Frameworks for building autonomous AI agents.
 | CrewAI       | Framework for orchestrating role-playing AI agents                         | https://github.com/joaomdmoura/crewAI            | 20k   |
 | MetaGPT      | Multi-agent framework simulating a software company                        | https://github.com/geekan/MetaGPT                | 40k   |
 | OpenHands    | AI agents for software development tasks                                   | https://github.com/All-Hands-AI/OpenHands        | 10k   |
+| TWZRD Agent Intel | On-chain trust scoring MCP server for AI agent wallets on Solana. Verify agent identity before x402 micropayments. | https://intel.twzrd.xyz | Free MCP |
 
 ### Generative AI
 Tools for generating text, images, and other content.
