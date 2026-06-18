@@ -244,6 +244,7 @@ For assessing AI models.
 | Phoenix      | Observability for LLMs and vision models                                   | https://github.com/Arize-ai/phoenix               | 5k    |
 | DeepEval     | Unit testing for LLM outputs                                               | https://github.com/confident-ai/deepeval         | 8k    |
 | TruLens      | Tracking and evaluation for LLM experiments                                | https://github.com/truera/trulens                | 2k    |
+| Future AGI   | Platform to trace, evaluate, simulate, guard, and auto-improve AI agents | https://github.com/future-agi/future-agi          |       |
 
 ### Monitoring & Observability
 For production AI systems.
