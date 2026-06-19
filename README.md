@@ -273,6 +273,7 @@ Frameworks for building autonomous AI agents.
 | CrewAI       | Framework for orchestrating role-playing AI agents                         | https://github.com/joaomdmoura/crewAI            | 20k   |
 | MetaGPT      | Multi-agent framework simulating a software company                        | https://github.com/geekan/MetaGPT                | 40k   |
 | OpenHands    | AI agents for software development tasks                                   | https://github.com/All-Hands-AI/OpenHands        | 10k   |
+| NotFair      | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP | https://github.com/nowork-studio/NotFair         | 2.9k  |
 
 ### Generative AI
 Tools for generating text, images, and other content.
