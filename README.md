@@ -252,6 +252,7 @@ For production AI systems.
 | Tool          | Description                                                                 | URL                                               | Stars |
 |---------------|-----------------------------------------------------------------------------|---------------------------------------------------|-------|
 | Phoenix      | ML observability tool                                                      | https://github.com/Arize-ai/phoenix               | 5k    |
+| Future AGI   | Platform to trace, evaluate, simulate, guard, and auto-improve AI agents | https://github.com/future-agi/future-agi          | 1.3k      |
 
 #### Advanced
 | Tool          | Description                                                                 | URL                                               | Stars |
