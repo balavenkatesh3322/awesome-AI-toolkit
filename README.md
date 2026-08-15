@@ -244,6 +244,7 @@ For assessing AI models.
 | Phoenix      | Observability for LLMs and vision models                                   | https://github.com/Arize-ai/phoenix               | 5k    |
 | DeepEval     | Unit testing for LLM outputs                                               | https://github.com/confident-ai/deepeval         | 8k    |
 | TruLens      | Tracking and evaluation for LLM experiments                                | https://github.com/truera/trulens                | 2k    |
+| agent-qa     | Natural-language web/mobile regression tests with memory and self-healing   | https://github.com/vostride/agent-qa             | 768   |
 
 ### Monitoring & Observability
 For production AI systems.
