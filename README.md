@@ -237,6 +237,7 @@ For assessing AI models.
 | Tool          | Description                                                                 | URL                                               | Stars |
 |---------------|-----------------------------------------------------------------------------|---------------------------------------------------|-------|
 | Ragas        | Framework for evaluating RAG pipelines                                     | https://github.com/explodinggradients/ragas      | 8k    |
+| Whiteboard AI Tutor | Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys. | https://github.com/molly554/whiteboard-ai-tutor | 588 |
 
 #### Advanced
 | Tool          | Description                                                                 | URL                                               | Stars |
