@@ -282,6 +282,7 @@ Tools for generating text, images, and other content.
 |---------------|-----------------------------------------------------------------------------|---------------------------------------------------|-------|
 | Ollama       | Run and manage local LLMs easily                                           | https://github.com/ollama/ollama                 | 70k   |
 | Stable Diffusion WebUI | User-friendly web interface for Stable Diffusion image generation          | https://github.com/AUTOMATIC1111/stable-diffusion-webui | 130k  |
+| ViralForge | Local short-video structure analysis and editable VFML project exports through CLI and MCP. | https://github.com/fendouai/ViralForge | 569 |
 
 #### Advanced
 | Tool          | Description                                                                 | URL                                               | Stars |
