@@ -237,6 +237,7 @@ For assessing AI models.
 | Tool          | Description                                                                 | URL                                               | Stars |
 |---------------|-----------------------------------------------------------------------------|---------------------------------------------------|-------|
 | Ragas        | Framework for evaluating RAG pipelines                                     | https://github.com/explodinggradients/ragas      | 8k    |
+| Lynote AI Study Agent | Tutor skill and scripted permissions/quoting benchmark; real-model runs need API keys. | https://github.com/lynote-ai/ai-study-agent | 514 |
 
 #### Advanced
 | Tool          | Description                                                                 | URL                                               | Stars |
